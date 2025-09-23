@@ -185,15 +185,15 @@ int main()
     auto buildEnd = std::chrono::high_resolution_clock::now();
 
     saveCache(cacheFile);
-    std::cout << "✅ Build completed.\n";
+    std::cout << "Build completed.\n";
 
-    // ⏱️ Time Calculation
+    // Time Calculation
     auto buildDuration = std::chrono::duration_cast<std::chrono::milliseconds>(buildEnd - buildStart);
     auto compileDuration = std::chrono::duration_cast<std::chrono::milliseconds>(compileEnd - compileStart);
     auto linkDuration = std::chrono::duration_cast<std::chrono::milliseconds>(linkEnd - linkStart);
 
-    // 📊 Print Report
-    std::cout << "\n=== 🧾 Build Summary ===\n";
+    // Print Report
+    std::cout << "\n=== Build Summary ===\n";
     std::cout << "Files Scanned:    " << (compiledFiles + skippedFiles) << '\n';
     std::cout << "Files Compiled:   " << compiledFiles << '\n';
     std::cout << "Files Skipped:    " << skippedFiles << '\n';

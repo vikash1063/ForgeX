@@ -1,4 +1,4 @@
-# ⚡ ForgeX: C++ Multithreaded Compilation Engine
+# ForgeX: C++ Multithreaded Compilation Engine
 
 ForgeX is a **high-performance C++ build system** designed to accelerate project compilation through **multithreading** and **change detection**.  
 It intelligently skips unchanged files and parallelizes builds, making C++ development faster and more efficient.
